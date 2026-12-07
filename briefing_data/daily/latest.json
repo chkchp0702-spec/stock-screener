@@ -17,7 +17,7 @@
  "top": [
   {
    "sector": "해운",
-   "score": 0.987,
+   "score": 0.988,
    "picks": [
     "HMM",
     "팬오션"
@@ -25,16 +25,15 @@
   },
   {
    "sector": "통신",
-   "score": 0.557,
+   "score": 0.585,
    "picks": [
     "SK텔레콤",
-    "KT",
     "LG유플러스"
    ]
   },
   {
    "sector": "건설",
-   "score": 0.474,
+   "score": 0.473,
    "picks": [
     "GS건설",
     "삼성E&A",
